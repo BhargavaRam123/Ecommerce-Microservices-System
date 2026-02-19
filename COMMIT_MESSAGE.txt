@@ -1,0 +1,14 @@
+Initial commit: E-Commerce Microservices System with Spring Boot and Spring Cloud
+
+Implemented complete microservices architecture with service discovery, API gateway, and fault tolerance:
+
+- Eureka Server for service registry and discovery
+- API Gateway for centralized routing and load balancing
+- Product Service with full CRUD operations and inventory management
+- Order Service with Feign client integration and Resilience4j patterns
+- Global exception handling across all services
+- H2 in-memory databases for data persistence
+- Circuit breaker and retry mechanisms for fault tolerance
+- Inter-service communication using OpenFeign
+- RESTful APIs with proper HTTP status codes
+
